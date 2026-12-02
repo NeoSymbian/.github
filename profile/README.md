@@ -135,17 +135,22 @@ The first target is the **Google Pixel 3a XL**; the **Pixel 3a** (same chip) has
   /e/OS). The USB console, the keys, the touchscreen, CPU clocks with touch boost and the temperature sensors work, and
   a new UFS driver (our own bring-up, two lanes at HS-G3, interrupts and a request queue, about 400 MB/s) recovers from
   faults and keeps a test C: drive on a spare partition. The modem, Wi-Fi and audio come next.
+- ✅ **The shell, built to its design** ([top-panel](https://github.com/NeoSymbian/docs/blob/main/neoui-shell/top-panel.md)
+  TP3–TP9, the phone, 2026-12-02): a top panel with a live island in the status bar (a call, a timer, a copy, music), a
+  lock screen with an optional PIN, a control centre with tiles you arrange, and a full-screen power menu (hold to power
+  off or restart). Calls ring as a banner over the app you are using and are answered or rejected from it, messages are
+  answered straight from their banner, and N9-style peek lets the screen follow your finger. Music keeps playing when you
+  leave Files, controlled from the panel and the home screen.
 
 ## Next
 
 Emergency calls through the modem's emergency call type.
 
 A **Settings app** of its own ([neoui-shell/settings](https://github.com/NeoSymbian/docs/blob/main/neoui-shell/settings.md#the-settings-app-neoset)): Settings
-leaves the shell for `NEOSET.EXE`, so it shows in Open apps, with every page of the Settings v2 design (Wi-Fi,
-mobile, sound profiles, display, battery, storage, apps, privacy, reset) in stages SE0–SE7. Every page now matches
-its design board, and since 2026-11-27 the data behind them is real: search over every row and value, drive and app
-sizes, screen-on time since a full charge, keypad tones and your own ringtones, wallpaper colours and font size,
-notification channels with Do not disturb, the switcher and home editor, and the SIM card lock.
+leaves the shell for `NEOSET.EXE`, with every page of the Settings v2 design and real data behind it (SE0–SE6, done
+2026-12-02). Left: the **display language**, so the shell, Settings and the kit speak Armenian and Russian as well as
+English (LG0–LG2), then a named build with all of it, tested on the phone. The pages for hidden Wi-Fi, mobile data and
+Bluetooth wait for their drivers.
 
 Old Symbian apps ([legacy](https://github.com/NeoSymbian/docs/blob/main/user-side/legacy.md)): unmodified S60 `.sis` apps in
 one shared 2010 window server inside the Rust UI. The **Old apps** screen already lists the installed apps from
