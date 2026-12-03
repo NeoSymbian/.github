@@ -141,7 +141,8 @@ The first target is the **Google Pixel 3a XL**; the **Pixel 3a** (same chip) has
   lock screen with an optional PIN, a control centre with tiles you arrange, and a full-screen power menu (hold to power
   off or restart). Calls ring as a banner over the app you are using and are answered or rejected from it, messages are
   answered straight from their banner, and N9-style peek lets the screen follow your finger. Music keeps playing when you
-  leave Files, controlled from the panel and the home screen.
+  leave Files, controlled from the panel and the home screen. **The UI speaks Armenian and Russian** as well as English
+  (the shell, Settings and the kit; W4, 2026-12-02): the language switches live and stays after a reboot.
 
 ## Next
 
@@ -149,14 +150,17 @@ Emergency calls through the modem's emergency call type.
 
 A **Settings app** of its own ([neoui-shell/settings](https://github.com/NeoSymbian/docs/blob/main/neoui-shell/settings.md#the-settings-app-neoset)): Settings
 leaves the shell for `NEOSET.EXE`, with every page of the Settings v2 design and real data behind it (SE0–SE6, done
-2026-12-02). Left: the **display language**, so the shell, Settings and the kit speak Armenian and Russian as well as
-English (LG0–LG2), then a named build with all of it, tested on the phone. The pages for hidden Wi-Fi, mobile data and
-Bluetooth wait for their drivers.
+2026-12-02; the display language LG0–LG2 in W4). The pages for hidden Wi-Fi, mobile data and Bluetooth wait for their
+drivers.
+
+The shell's next wave, **W5** ([neoui-shell](https://github.com/NeoSymbian/docs/blob/main/neoui-shell/README.md#finishing-plan-2026-11-27)):
+a notification history that survives a reboot (TP10), quick launch from the lock screen (TP8b), and the language for
+the other apps (Phone, Files, Clock and Calendar, Browser; LG3).
 
 Old Symbian apps ([legacy](https://github.com/NeoSymbian/docs/blob/main/user-side/legacy.md)): unmodified S60 `.sis` apps in
-one shared 2010 window server inside the Rust UI. The **Old apps** screen already lists the installed apps from
-Symbian's app registry, with their icons, and starts them (QEMU); next come SVG icons and getting X-plore and Frozen
-Bubble through their start-up.
+one shared 2010 window server inside the Rust UI. The **Classic apps** screen (`CLASSIC.EXE`, in the legacy repo since
+MV2, 2026-11-27) lists the installed apps from Symbian's app registry, with their icons, and starts them. Frozen
+Bubble plays a full game with sound; next come X-plore's copy, rename and kept settings, and several apps at once.
 
 Sharing `E:` with a PC over USB, updates from the phone itself, and power (battery, idle, sleep)
   ([the storage plan](https://github.com/NeoSymbian/docs/blob/main/storage/filesystem.md)).
@@ -174,7 +178,7 @@ Follow along in the [roadmap](https://github.com/NeoSymbian/docs/blob/main/roadm
 | [neohw](https://github.com/NeoSymbian/neohw) | The hardware's user side in Rust (was telephony + neolink): the modem, audio, Wi-Fi and IP daemons; [hardware.md](https://github.com/NeoSymbian/docs/blob/main/hardware/README.md) lists every driver |
 | [files](https://github.com/NeoSymbian/files) | Files: the file manager (Rust + Slint), its file-operation engine, the file index, the text, code and table formats and the image formats |
 | [phone](https://github.com/NeoSymbian/phone) | Phone, Contacts and Messages: the NEOPHONE app (Rust + Slint), its contacts model, call and message logic |
-| [legacy](https://github.com/NeoSymbian/legacy) | Old S60 apps inside the Rust UI: LEGACY.EXE (the guest window server and the Old apps launcher), the legacy component list and `.sis` tools |
+| [legacy](https://github.com/NeoSymbian/legacy) | Old S60 apps inside the Rust UI: LEGACY.EXE (the guest window server), the Classic apps launcher `CLASSIC.EXE`, the legacy component list and `.sis` tools |
 | [browser](https://github.com/NeoSymbian/browser) | The web browser: Servo on NeoSymbian (the armv7 host proof, the embedder, measurements) |
 | [symbian-qemu](https://github.com/NeoSymbian/symbian-qemu) | The Syborg board package: the baseport, QEMU 11.1 with the Syborg board, the test runner |
 | `oss.*` | The 2010 Symbian packages the build pins, forked from [SymbianSource](https://github.com/SymbianSource) |
