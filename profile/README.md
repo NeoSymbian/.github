@@ -131,11 +131,11 @@ The first target is the **Google Pixel 3a XL**; the **Pixel 3a** (same chip) has
   the ARMv8 CRC, AES and SHA instructions (also on both of the phone's core clusters), the multicore checks, and the
   touch UI itself, now with a screen, touch and keys that can be watched over VNC.
 - ✅ **A second phone: the OnePlus 6T** ([fajita](https://github.com/NeoSymbian/docs/blob/main/hardware/devices/fajita.md),
-  OP0–OP10 and U1–U6, 2026-11-26 to 2026-12-03): the kernel and the Rust UI boot on Qualcomm's SDM845, from RAM (the
-  phone keeps /e/OS). The USB console, the keys, the touchscreen, CPU clocks with touch boost and the temperature
+  OP0–OP11 and U1–U6, 2026-11-26 to 2026-12-03): the kernel and the Rust UI boot on Qualcomm's SDM845, from RAM (the
+  phone keeps its own OS). The USB console, the keys, the touchscreen, CPU clocks with touch boost and the temperature
   sensors work, and a new UFS driver (our own bring-up, two lanes at HS-G3, interrupts and a request queue, about
   400 MB/s) recovers from faults and keeps a test C: drive on a spare partition. The screen dims and wakes, the
-  battery charges, and the modem registers on LTE with calls and SMS both ways. Wi-Fi and call audio come next.
+  battery charges, and the modem registers on LTE with calls and SMS both ways, and Wi-Fi joins WPA2 networks. Call audio comes next.
 - ✅ **The shell, built to its design** ([top-panel](https://github.com/NeoSymbian/docs/blob/main/neoui-shell/top-panel.md)
   TP3–TP9, the phone, 2026-12-02): a top panel with a live island in the status bar (a call, a timer, a copy, music), a
   lock screen with an optional PIN, a control centre with tiles you arrange, and a full-screen power menu (hold to power
