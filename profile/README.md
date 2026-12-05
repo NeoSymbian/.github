@@ -153,9 +153,10 @@ leaves the shell for `NEOSET.EXE`, with every page of the Settings v2 design and
 2026-12-02; the display language LG0–LG2 in W4). The pages for hidden Wi-Fi, mobile data and Bluetooth wait for their
 drivers.
 
-The shell's next wave, **W5** ([neoui-shell](https://github.com/NeoSymbian/docs/blob/main/neoui-shell/README.md#finishing-plan-2026-11-27)):
-a notification history that survives a reboot (TP10), quick launch from the lock screen (TP8b), and the language for
-the other apps (Phone, Files, Clock and Calendar, Browser; LG3).
+The shell's **W5** ([neoui-shell](https://github.com/NeoSymbian/docs/blob/main/neoui-shell/README.md#finishing-plan-2026-11-27))
+landed on 2026-12-05 (neoui#76): a notification history that survives a reboot (TP10) and quick launch from the lock
+screen (TP8b), both tried on the phone. Next: the language for the other apps (Phone, Files, Clock and Calendar,
+Browser; LG3) and the Browser's site storage.
 
 Old Symbian apps ([legacy](https://github.com/NeoSymbian/docs/blob/main/user-side/legacy.md)): unmodified S60 `.sis` apps in
 one shared 2010 window server inside the Rust UI. The **Classic apps** screen (`CLASSIC.EXE`, in the legacy repo since
