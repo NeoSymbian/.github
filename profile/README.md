@@ -155,8 +155,9 @@ drivers.
 
 The shell's **W5** ([neoui-shell](https://github.com/NeoSymbian/docs/blob/main/neoui-shell/README.md#finishing-plan-2026-11-27))
 landed on 2026-12-05 (neoui#76): a notification history that survives a reboot (TP10) and quick launch from the lock
-screen (TP8b), both tried on the phone. Next: the language for the other apps (Phone, Files, Clock and Calendar,
-Browser; LG3) and the Browser's site storage.
+screen (TP8b), both tried on the phone. **W6** finished it on 2026-12-05: Phone, Files, Clock and Calendar and the
+Browser follow the display language for the kit's text (LG3), Settings opens the notification history, and the
+Browser keeps localStorage and IndexedDB on the phone. The named build 2026-12-05-pangolinfox is on the Pixel's slot b.
 
 Old Symbian apps ([legacy](https://github.com/NeoSymbian/docs/blob/main/user-side/legacy.md)): unmodified S60 `.sis` apps in
 one shared 2010 window server inside the Rust UI. The **Classic apps** screen (`CLASSIC.EXE`, in the legacy repo since
