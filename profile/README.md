@@ -55,6 +55,11 @@ The first target is the **Google Pixel 3a XL**; the **Pixel 3a** (same chip) has
   **LTE**, the status bar shows the operator and signal bars, and calls go out and come in from the Phone screen
   with **two-way audio** on the earpiece or loudspeaker (Mute, Speaker, volume keys, keypad tones). The Pixel's
   audio DSP runs under our kernel.
+- ✅ **Mobile data on the phone** ([modem C10](https://github.com/NeoSymbian/docs/blob/main/hardware/modem.md), 2026-12-08):
+  our kernel drives the IPA data endpoints, the modem daemon brings up the data connection, and NEONET runs a
+  second IP interface beside Wi-Fi. Pages load over **LTE** (about 450 KB/s) and **3G**, Wi-Fi takes over when it
+  joins, and data comes back after Mobile data off/on or a modem restart. Settings has Mobile data, Roaming, Network
+  mode, access points and a monthly data count. IPv6 waits for an operator that offers it.
 - ✅ **Wi-Fi on the phone** ([wifi](https://github.com/NeoSymbian/docs/blob/main/hardware/wifi.md) W0–W7, W5a): the modem starts
   the Wi-Fi firmware, our kernel drives the WCN3990's copy engines, HTC and WMI, and **Settings → Wi-Fi lists the
   networks nearby** on 2.4 and 5 GHz. **The phone joins a WPA2 network**: our kernel does the 802.11 join, a Rust
@@ -150,8 +155,8 @@ Emergency calls through the modem's emergency call type.
 
 A **Settings app** of its own ([neoui-shell/settings](https://github.com/NeoSymbian/docs/blob/main/neoui-shell/settings.md#the-settings-app-neoset)): Settings
 leaves the shell for `NEOSET.EXE`, with every page of the Settings v2 design and real data behind it (SE0–SE6, done
-2026-12-02; the display language LG0–LG2 in W4). The pages for hidden Wi-Fi, mobile data and Bluetooth wait for their
-drivers.
+2026-12-02; the display language LG0–LG2 in W4). The pages for hidden Wi-Fi and Bluetooth wait for their drivers;
+the mobile data pages are live since C10.
 
 The shell's **W5** ([neoui-shell](https://github.com/NeoSymbian/docs/blob/main/neoui-shell/README.md#finishing-plan-2026-11-27))
 landed on 2026-12-05 (neoui#76): a notification history that survives a reboot (TP10) and quick launch from the lock
