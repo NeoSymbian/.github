@@ -113,6 +113,11 @@ The first target is the **Google Pixel 3a XL**; the **Pixel 3a** (same chip) has
   repeating events, reminders, anniversaries and your contacts' birthdays, .ics import from Files). A resident
   service, DTSRV, keeps every alarm, timer, event and to-do and rings them over any app, with the screen woken, a
   tone, Snooze and Dismiss, and a card in the notification shade; they survive a restart.
+- ✅ **NeoStore, the app store on the phone** ([store](https://github.com/NeoSymbian/docs/blob/main/apps/store.md) ST7,
+  2026-12-16): browse the catalogue over HTTPS, install an app with a progress card in the notification shade, open
+  it, and uninstall it there or in Settings → Apps. Every install goes through NeoStore: a .sis or .sisx opened in
+  Files gets a "Not from NeoStore" warning and user capabilities only, and S60 apps installed to the memory card show
+  up in Classic apps. Ratings come next (ST8).
 - 🚧 **Video in Files** ([files-app](https://github.com/NeoSymbian/docs/blob/main/apps/files/README.md) FA12, the phone):
   MP4, MOV, 3GP and Matroska/WebM with H.264, VP8 and VP9 pictures and AAC, Vorbis and Opus sound, all decoded in
   pure Rust; 720p plays at about 30 fps in portrait with seek, speed, mute, rotate and full screen. Still open:
