@@ -121,7 +121,9 @@ The first target is the **Google Pixel 3a XL**; the **Pixel 3a** (same chip) has
   real web pages, https included, in the Browser app on the phone (WB4). You can type into forms in English and
   Armenian, answer page dialogs, upload a file through Files, open pages in tabs, press and hold a link for its menu,
   find text on the page, select and copy it, and keep bookmarks, history and downloads, with scrolling at 15–18 frames
-  a second (WB5). The groundwork:
+  a second (WB5). WB10 (2026-12-16) made it daily-use: a 1 GB engine heap, Ion and WebAssembly, sealed Wi-Fi keys,
+  videos decoded by the phone's video hardware (Venus) with sound, YouTube full screen at 30 frames a second, a reading
+  view, and a new in-page video player in three sizes with double-tap jumps and playback speed. The groundwork:
   Servo 0.8 runs on emulated 32-bit ARM Linux at phone size (WB0). On the phone, the kernel now gives apps hardware
   floating point and NEON, switched per thread, plus 16 MB thread stacks and secure random numbers (WB1). Rust's
   standard library and Tokio run on the phone and fetch web pages over Wi-Fi (WB2), and Servo's JavaScript engine,
