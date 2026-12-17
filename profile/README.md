@@ -162,6 +162,13 @@ The first target is the **Google Pixel 3a XL**; the **Pixel 3a** (same chip) has
   answered straight from their banner, and N9-style peek lets the screen follow your finger. Music keeps playing when you
   leave Files, controlled from the panel and the home screen. **The UI speaks Armenian and Russian** as well as English
   (the shell, Settings and the kit; W4, 2026-12-02): the language switches live and stays after a reboot.
+- ✅ **The GPU and the display hardware** ([gpu](https://github.com/NeoSymbian/docs/blob/main/hardware/gpu.md),
+  [display](https://github.com/NeoSymbian/docs/blob/main/hardware/display.md),
+  [gpu-mesa](https://github.com/NeoSymbian/docs/blob/main/hardware/gpu-mesa.md); GX1–GX5, DP1–DP3, GL1, the phone,
+  2026-12-17): the Pixel's Adreno 615 runs under our kernel. Its power and management firmware come up, every app gets
+  its own GPU page tables, a hung GPU recovers in milliseconds, and a 30-minute stress run finds no errors. Apps reach
+  it through a new GPU driver, and Mesa's freedreno draws with OpenGL ES 3.2 on it. The display flips frames on vsync
+  (60 Hz, a present on screen in about 16 ms) and composes up to four layers in hardware.
 
 ## Next
 
