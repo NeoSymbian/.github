@@ -121,10 +121,10 @@ The first target is the **Google Pixel 3a XL**; the **Pixel 3a** (same chip) has
   account), and read the reviews sorted by newest, highest or lowest. Old S60 apps that ask Symbian's SIS registry
   what is installed (fshell's `swi`, for one) see every package NeoStore installed, through the original 2010 client.
 - 🚧 **Built-in apps updated through NeoStore** ([store-system-apps](https://github.com/NeoSymbian/docs/blob/main/apps/store-system-apps.md)
-  ST12–ST16, 2026-12-16): every app of ours is in the ROM and also a signed NeoStore package. The build publishes
-  them to the store's Dev channel with their icon, licence and a link to the source at that commit; an update
-  installs over the ROM copy, and "Remove updates" brings the ROM copy back (tested on the Pixel). Still open:
-  NeoStore's own screens for these updates (ST15) and the first release to Stable.
+  ST12–ST16, 2026-12-17): every app of ours is in the ROM and also a signed NeoStore package. The build publishes
+  them to the store's Dev channel with their icon, licence and a link to the source at that commit; all 13 are on
+  Stable too. An update installs over the ROM copy, and "Remove updates" brings the ROM copy back (tested on the
+  Pixel). Still open: NeoStore's own screens for these updates (ST15).
 - 🚧 **Video in Files** ([files-app](https://github.com/NeoSymbian/docs/blob/main/apps/files/README.md) FA12, the phone):
   MP4, MOV, 3GP and Matroska/WebM with H.264, VP8 and VP9 pictures and AAC, Vorbis and Opus sound, all decoded in
   pure Rust; 720p plays at about 30 fps in portrait with seek, speed, mute, rotate and full screen. Still open:
