@@ -169,6 +169,10 @@ The first target is the **Google Pixel 3a XL**; the **Pixel 3a** (same chip) has
   its own GPU page tables, a hung GPU recovers in milliseconds, and a 30-minute stress run finds no errors. Apps reach
   it through a new GPU driver, and Mesa's freedreno draws with OpenGL ES 3.2 on it. The display flips frames on vsync
   (60 Hz, a present on screen in about 16 ms) and composes up to four layers in hardware.
+- ✅ **The shell and video on the GPU and the display planes** (GX6–GX9, DP4–DP5, the phone, 2026-12-18): the shell's
+  slides and fades run on display planes and its scrolls on the GPU. Files plays video with no copy: in portrait the
+  display scales and converts the decoder's pictures, and in landscape the GPU turns them, at 30 fps with the player's
+  controls drawn over the moving picture.
 
 ## Next
 
