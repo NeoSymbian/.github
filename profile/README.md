@@ -173,10 +173,19 @@ The first target is the **Google Pixel 3a XL**; the **Pixel 3a** (same chip) has
   slides and fades run on display planes and its scrolls on the GPU. Files plays video with no copy: in portrait the
   display scales and converts the decoder's pictures, and in landscape the GPU turns them, at 30 fps with the player's
   controls drawn over the moving picture.
+- ✅ **The browser on the GPU** ([gpu-mesa](https://github.com/NeoSymbian/docs/blob/main/hardware/gpu-mesa.md); GL3–GL4,
+  the phone, 2026-12-18): Servo's WebRender draws pages with OpenGL ES on the Adreno and scrolls at about 30 fps, and
+  inline 720p video plays at 28.6 fps as GPU textures with no copy. Without a GPU the browser falls back to drawing on
+  the CPU. A 30-minute mixed run of browser, video and Files found no reset and no GPU fault. The GPU now starts by
+  itself at boot (GX11), and the named build **2026-12-18-yakquill**, with all of it, is installed on the Pixel's slot a.
 
 ## Next
 
 Emergency calls through the modem's emergency call type.
+
+The browser at **60 fps** (GL5 in [gpu-mesa](https://github.com/NeoSymbian/docs/blob/main/hardware/gpu-mesa.md)):
+60 fps scrolling, CSS animations on the compositor with no scene rebuild, no animation of images off screen, and GPU
+buffers the CPU can read fast.
 
 A **Settings app** of its own ([neoui-shell/settings](https://github.com/NeoSymbian/docs/blob/main/neoui-shell/settings.md#the-settings-app-neoset)): Settings
 leaves the shell for `NEOSET.EXE`, with every page of the Settings v2 design and real data behind it (SE0–SE6, done
